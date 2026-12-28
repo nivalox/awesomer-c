@@ -4,13 +4,13 @@ Please ensure your pull request adheres to the following guidelines:
 
 > If you forget any of these I will nicely ask you to change it in the pull request.
 
-# Updating [README.md](https://github.com/aleksandar-todorovic/awesome-c/blob/master/README.md)
+# Updating [README.md](https://github.com/nivalox/awesomer-c/blob/master/README.md)
 
 - Make an individual pull request for each suggestion.
 - You can either add a link or new categories, or improvements... all are welcome.
   - If you have other ideas for discussion please leave an issue.
 - Use the following format: [Project Name][Project Link] - Description. [`License Name`](License Link)
-  - Example: `[Clang][38] - C compiler for LLVM. Supports C11. ['NCSA'](https://en.wikipedia.org/wiki/Software_license)`
+  - Example: ``[Clang][38] - C compiler for LLVM. [`NCSA`](https://spdx.org/licenses/NCSA.html).``
   - Keep descriptions simple.
   - Licenses are optional, but encouraged.
   - License should be link to the project's license file if applicable.
@@ -28,8 +28,8 @@ Please ensure your pull request adheres to the following guidelines:
 # How to contribute from GitHub.com
 
 - Make sure you have a free [GitHub.com](https://github.com/join) account and you are logged in.
-- Find an appropriate topic category in the [README.md](https://github.com/aleksandar-todorovic/awesome-c/blob/master/README.md) file to add it under, or add your own if you think it is needed.
-- Click the :pencil: button [Edit link](https://github.com/aleksandar-todorovic/awesome-c/edit/master/README.md) on the top right-hand corner of the README.md. This will do two things:
+- Find an appropriate topic category in the [README.md](https://github.com/nivalox/awesomer-c/blob/master/README.md) file to add it under, or add your own if you think it is needed.
+- Click the :pencil: button [Edit link](https://github.com/nivalox/awesomer-c/edit/master/README.md) on the top right-hand corner of the README.md. This will do two things:
   - Fork the repository to your account.
   - Create a new branch so you can send your changes in a pull request.
 - Add your changes.
